@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BMK Voice</string>
+    <string name="title_bmk_voice_boom">BMK VOICE</string>
+    <string name="subtitle_megaphone">DEVICE MIC  •  BLUETOOTH SPEAKER</string>
+    <string name="logo_content_description">BMK Voice Logo</string>
+
+    <string name="bluetooth_section_label">BLUETOOTH SPEAKER</string>
+    <string name="status_not_connected">Not Connected</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_connected_device">Connected: %1$s</string>
+    <string name="status_bluetooth_off">Bluetooth Off</string>
+    <string name="status_permission_needed">Permission Needed</string>
+
+    <string name="btn_bluetooth_connect">CONNECT BLUETOOTH</string>
+    <string name="btn_bluetooth_manage">SPEAKER SETTINGS</string>
+
+    <string name="btn_live_boom">LIVE MIC</string>
+    <string name="btn_stop_boom">STOP MIC</string>
+    <string name="live_hint_ready">Connect a Bluetooth speaker, then tap LIVE MIC to send clear vocals.</string>
+    <string name="live_hint_active">LIVE VOCALS — Device mic to %1$s</string>
+    <string name="live_hint_active_phone">Waiting for Bluetooth speaker connection…</string>
+    <string name="error_bt_required_for_live">Connect a Bluetooth speaker first. Audio only routes to Bluetooth to prevent echo.</string>
+
+    <string name="gain_label">VOCAL GAIN</string>
+    <string name="gain_value_format">%1$.1fx</string>
+    <string name="mic_level_label">VOCAL INPUT LEVEL</string>
+
+    <string name="btn_record_voice_boom">RECORD VOICE</string>
+    <string name="btn_stop_record_boom">STOP RECORDING</string>
+    <string name="recording_ready">Saves vocals to bmk_voice.mp3</string>
+    <string name="recording_active">RECORDING  %1$s</string>
+    <string name="recording_saved">Saved: %1$s</string>
+
+    <string name="btn_play_recording">PLAY</string>
+    <string name="btn_stop_playback">STOP</string>
+    <string name="btn_share_recording">SHARE</string>
+
+    <string name="permission_rationale">Microphone and Bluetooth permissions are needed to send live vocals to your Bluetooth speaker.</string>
+    <string name="permission_denied">Grant Microphone &amp; Bluetooth permissions in Settings to use BMK Voice.</string>
+    <string name="error_no_bluetooth">Bluetooth is not supported on this device.</string>
+    <string name="error_mic_init">Could not start microphone audio stream. Please verify mic permission.</string>
+    <string name="error_record_failed">Could not save recording: %1$s</string>
+    <string name="dialog_speakers_title">Paired Bluetooth Speakers</string>
+    <string name="dialog_speakers_empty">No paired Bluetooth devices found. Open Bluetooth settings to pair your speaker.</string>
+    <string name="dialog_open_bt_settings">Open Bluetooth Settings</string>
+    <string name="dialog_enable_bt">Turn On Bluetooth</string>
+    <string name="dialog_close">Close</string>
+    <string name="action_app_settings">App Settings</string>
+    <string name="speaker_connected_tag">Connected</string>
+    <string name="speaker_paired_tag">Paired — Tap to connect in Settings</string>
+    <string name="share_chooser_title">Share bmk_voice.mp3</string>
+</resources>

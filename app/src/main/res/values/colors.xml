@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="boom_bg">#121212</color>
+    <color name="boom_surface">#1C1C1E</color>
+    <color name="boom_surface_elevated">#252529</color>
+    <color name="boom_stroke">#333338</color>
+    <color name="boom_yellow">#FFC107</color>
+    <color name="boom_yellow_dark">#FFA000</color>
+    <color name="boom_yellow_glow">#33FFC107</color>
+    <color name="boom_on_yellow">#121212</color>
+    <color name="boom_red">#FF3B30</color>
+    <color name="boom_red_glow">#33FF3B30</color>
+    <color name="boom_green">#2ECC71</color>
+    <color name="boom_green_glow">#262ECC71</color>
+    <color name="boom_text_primary">#F5F5F7</color>
+    <color name="boom_text_secondary">#A1A1AA</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "BMK Voice",
+  "description": "Send live vocals from your phone microphone to a Bluetooth speaker and record voice clips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
